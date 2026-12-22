@@ -98,11 +98,9 @@ EmployeeManagementSystem/
 
 │       └── DatabaseConnection.java
 
-├── lib/
-
 ├── nbproject/
 
-├── test/
+├── screenshots/
 
 ├── build.xml
 
@@ -112,9 +110,15 @@ EmployeeManagementSystem/
 
 ├── .gitignore
 
+├── LICENSE
+
 └── README.md
 
 ```
+
+
+
+The `lib/` directory is created locally during installation to store the MySQL Connector/J library.
 
 
 
@@ -186,17 +190,19 @@ Total Salary = Base Salary + (Overtime Hours × Overtime Rate)
 
 3\. Execute the `schema.sql` file to create the database and tables.
 
-4\. Open the project in NetBeans.
+4\. Download MySQL Connector/J 26.10.0 from the \[official MySQL website](https://dev.mysql.com/downloads/connector/j/).
 
-5\. Download MySQL Connector/J 26.10.0 from the \[official MySQL website](https://dev.mysql.com/downloads/connector/j/). Create a `lib` folder in the project root and place `mysql-connector-j-26.10.0.jar` inside it.
+5\. Create a `lib` folder in the project root and place `mysql-connector-j-26.10.0.jar` inside it.
 
 6\. Create an environment variable named `MYSQL\_PASSWORD` and set its value to your MySQL password.
 
-7\. Update the database connection settings in `DatabaseConnection.java` if necessary.
+7\. Open the project in NetBeans.
 
-8\. Restart NetBeans after configuring the environment variable.
+8\. Update the database connection settings in `DatabaseConnection.java` if necessary.
 
-9\. Run `Main.java`.
+9\. Restart NetBeans if it was already running when the environment variable was configured.
+
+10\. Run `Main.java`.
 
 
 
@@ -220,7 +226,7 @@ The default database connection settings are:
 
 | Username | root |
 
-| Password | MYSQL\_PASSWORD environment variable |
+| Password | `MYSQL\_PASSWORD` environment variable |
 
 
 
@@ -260,7 +266,9 @@ For production environments, a dedicated database user with limited permissions 
 
 ```
 
-## Screenshots
+
+
+\## Screenshots
 
 
 
@@ -359,6 +367,8 @@ For production environments, a dedicated database user with limited permissions 
 
 
 This project is licensed under the MIT License.
+
+
 
 See the \[LICENSE](LICENSE) file for details.
 
