@@ -1,0 +1,19 @@
+# Build output
+/build/
+/dist/
+*.class
+
+# NetBeans private configuration
+/nbproject/private/
+
+# Environment and sensitive files
+.env
+.env.*
+*.log
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# External dependencies
+/lib/*.jar
