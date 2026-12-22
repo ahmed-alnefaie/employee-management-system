@@ -1,4 +1,4 @@
-\# Employee Management System
+# Employee Management System
 
 
 
@@ -6,69 +6,69 @@ A console-based Employee Management System developed using Java and MySQL. The p
 
 
 
-\## Features
+## Features
 
 
 
-\- Add, search, update, and delete employees.
+- Add, search, update, and delete employees.
 
-\- Display all employees and their detailed information.
+- Display all employees and their detailed information.
 
-\- Support two employee types: Manager and Developer.
+- Support two employee types: Manager and Developer.
 
-\- Calculate salaries based on bonuses and overtime payments.
+- Calculate salaries based on bonuses and overtime payments.
 
-\- Add, search, and display departments.
+- Add, search, and display departments.
 
-\- Assign employees to departments.
+- Assign employees to departments.
 
-\- Prevent duplicate employee and department IDs.
+- Prevent duplicate employee and department IDs.
 
-\- Validate user input and handle exceptions.
+- Validate user input and handle exceptions.
 
-\- Confirm employee deletion before execution.
+- Confirm employee deletion before execution.
 
-\- Store employee and department information permanently in MySQL.
-
-
-
-\## Technologies Used
+- Store employee and department information permanently in MySQL.
 
 
 
-\- Java
-
-\- MySQL
-
-\- JDBC
-
-\- MySQL Connector/J
-
-\- Apache Ant
-
-\- NetBeans IDE
-
-\- MySQL Workbench
+## Technologies Used
 
 
 
-\## Object-Oriented Programming Concepts
+- Java
+
+- MySQL
+
+- JDBC
+
+- MySQL Connector/J
+
+- Apache Ant
+
+- NetBeans IDE
+
+- MySQL Workbench
 
 
 
-\- \*\*Encapsulation:\*\* Private attributes with getters and setters.
-
-\- \*\*Inheritance:\*\* Manager and Developer classes extend the Employee class.
-
-\- \*\*Abstraction:\*\* Abstract Employee class and Payable interface.
-
-\- \*\*Polymorphism:\*\* Different salary calculations based on employee type.
-
-\- \*\*Association:\*\* Employees can be assigned to departments.
+## Object-Oriented Programming Concepts
 
 
 
-\## Project Structure
+- **Encapsulation:** Private attributes with getters and setters.
+
+- **Inheritance:** Manager and Developer classes extend the Employee class.
+
+- **Abstraction:** Abstract Employee class and Payable interface.
+
+- **Polymorphism:** Different salary calculations based on employee type.
+
+- **Association:** Employees can be assigned to departments.
+
+
+
+## Project Structure
 
 
 
@@ -98,9 +98,11 @@ EmployeeManagementSystem/
 
 │       └── DatabaseConnection.java
 
+├── lib/
+
 ├── nbproject/
 
-├── screenshots/
+├── test/
 
 ├── build.xml
 
@@ -110,29 +112,23 @@ EmployeeManagementSystem/
 
 ├── .gitignore
 
-├── LICENSE
-
 └── README.md
 
 ```
 
 
 
-The `lib/` directory is created locally during installation to store the MySQL Connector/J library.
+## Database Design
 
 
 
-\## Database Design
+The system uses a relational MySQL database named `employee_management` with two tables:
 
 
 
-The system uses a relational MySQL database named `employee\_management` with two tables:
+- `employees`: Stores employee information, employee types, salary details, and department assignments.
 
-
-
-\- `employees`: Stores employee information, employee types, salary details, and department assignments.
-
-\- `departments`: Stores department IDs and names.
+- `departments`: Stores department IDs and names.
 
 
 
@@ -140,11 +136,11 @@ The tables have a one-to-many relationship using a foreign key. Each department 
 
 
 
-\## Salary Calculation
+## Salary Calculation
 
 
 
-\*\*Manager\*\*
+**Manager**
 
 
 
@@ -152,7 +148,7 @@ Total Salary = Base Salary + Bonus
 
 
 
-\*\*Developer\*\*
+**Developer**
 
 
 
@@ -160,53 +156,51 @@ Total Salary = Base Salary + (Overtime Hours × Overtime Rate)
 
 
 
-\## Getting Started
+## Getting Started
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
-\- Java Development Kit (JDK)
+- Java Development Kit (JDK)
 
-\- NetBeans IDE
+- NetBeans IDE
 
-\- MySQL Server 8.0.16 or later
+- MySQL Server 8.0.16 or later
 
-\- MySQL Connector/J
+- MySQL Connector/J
 
-\- MySQL Workbench or another MySQL client
-
-
-
-\### Installation
+- MySQL Workbench or another MySQL client
 
 
 
-1\. Download or clone this repository.
-
-2\. Open MySQL Workbench and connect to your local MySQL server.
-
-3\. Execute the `schema.sql` file to create the database and tables.
-
-4\. Download MySQL Connector/J 26.10.0 from the \[official MySQL website](https://dev.mysql.com/downloads/connector/j/).
-
-5\. Create a `lib` folder in the project root and place `mysql-connector-j-26.10.0.jar` inside it.
-
-6\. Create an environment variable named `MYSQL\_PASSWORD` and set its value to your MySQL password.
-
-7\. Open the project in NetBeans.
-
-8\. Update the database connection settings in `DatabaseConnection.java` if necessary.
-
-9\. Restart NetBeans if it was already running when the environment variable was configured.
-
-10\. Run `Main.java`.
+### Installation
 
 
 
-\## Database Configuration
+1. Download or clone this repository.
+
+2. Open MySQL Workbench and connect to your local MySQL server.
+
+3. Execute the `schema.sql` file to create the database and tables.
+
+4. Open the project in NetBeans.
+
+5. Download MySQL Connector/J 26.10.0 from the [official MySQL website](https://dev.mysql.com/downloads/connector/j/). Create a `lib` folder in the project root and place `mysql-connector-j-26.10.0.jar` inside it.
+
+6. Create an environment variable named `MYSQL_PASSWORD` and set its value to your MySQL password.
+
+7. Update the database connection settings in `DatabaseConnection.java` if necessary.
+
+8. Restart NetBeans after configuring the environment variable.
+
+9. Run `Main.java`.
+
+
+
+## Database Configuration
 
 
 
@@ -222,11 +216,11 @@ The default database connection settings are:
 
 | Port | 3306 |
 
-| Database | employee\_management |
+| Database | employee_management |
 
 | Username | root |
 
-| Password | `MYSQL\_PASSWORD` environment variable |
+| Password | MYSQL_PASSWORD environment variable |
 
 
 
@@ -238,7 +232,7 @@ For production environments, a dedicated database user with limited permissions 
 
 
 
-\## Application Menu
+## Application Menu
 
 
 
@@ -246,139 +240,135 @@ For production environments, a dedicated database user with limited permissions 
 
 ===== Employee Management System =====
 
-1\. Add Employee
+1. Add Employee
 
-2\. Display All Employees
+2. Display All Employees
 
-3\. Search Employee
+3. Search Employee
 
-4\. Update Employee
+4. Update Employee
 
-5\. Delete Employee
+5. Delete Employee
 
-6\. Add Department
+6. Add Department
 
-7\. Display All Departments
+7. Display All Departments
 
-8\. Assign Employee to Department
+8. Assign Employee to Department
 
-0\. Exit
+0. Exit
 
 ```
 
+## Screenshots
 
 
-\## Screenshots
 
+### Main Menu
 
 
-\### Main Menu
 
+![Main Menu](screenshots/main-menu.png)
 
 
-!\[Main Menu](screenshots/main-menu.png)
 
+### Add Employee
 
 
-\### Add Employee
 
+![Add Employee](screenshots/add-employee.png)
 
 
-!\[Add Employee](screenshots/add-employee.png)
 
+### Display All Employees
 
 
-\### Display All Employees
 
+![Display All Employees](screenshots/display-employees.png)
 
 
-!\[Display All Employees](screenshots/display-employees.png)
 
+### Search Employee
 
 
-\### Search Employee
 
+![Search Employee](screenshots/search-employee.png)
 
 
-!\[Search Employee](screenshots/search-employee.png)
 
+### Update Employee
 
 
-\### Update Employee
 
+![Update Employee](screenshots/update-employee.png)
 
 
-!\[Update Employee](screenshots/update-employee.png)
 
+### Delete Employee
 
 
-\### Delete Employee
 
+![Delete Employee](screenshots/delete-employee.png)
 
 
-!\[Delete Employee](screenshots/delete-employee.png)
 
+### Display Departments
 
 
-\### Display Departments
 
+![Display Departments](screenshots/departments.png)
 
 
-!\[Display Departments](screenshots/departments.png)
 
+### Assign Employee to Department
 
 
-\### Assign Employee to Department
 
+![Assign Department](screenshots/assign-department.png)
 
 
-!\[Assign Department](screenshots/assign-department.png)
 
+### MySQL Database
 
 
-\### MySQL Database
 
+![MySQL Database](screenshots/database.png)
 
 
-!\[MySQL Database](screenshots/database.png)
 
+## Future Improvements
 
 
-\## Future Improvements
 
+- Graphical user interface (GUI).
 
+- User authentication and role-based access control.
 
-\- Graphical user interface (GUI).
+- Advanced employee search and filtering.
 
-\- User authentication and role-based access control.
+- Department update and deletion.
 
-\- Advanced employee search and filtering.
+- Employee reports and data export.
 
-\- Department update and deletion.
+- Automated unit and integration testing.
 
-\- Employee reports and data export.
 
-\- Automated unit and integration testing.
 
-
-
-\## License
+## License
 
 
 
 This project is licensed under the MIT License.
 
-
-
-See the \[LICENSE](LICENSE) file for details.
-
-
-
-\## Author
+See the [LICENSE](LICENSE) file for details.
 
 
 
-\*\*Ahmed Alnefaie\*\*
+## Author
+
+
+
+**Ahmed Alnefaie**
 
 
 
